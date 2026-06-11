@@ -1,0 +1,25 @@
+# ── Heavy data: hosted on Kaggle, NOT on GitHub ──────────────────────
+mslt_preprocessed/
+
+# ── Model weights, checkpoints, local runs ───────────────────────────
+slt/
+notebooks_filter_resultat/notebook2_results_minfreq2/
+*.zip
+*.pt
+*.pth
+*.h5
+*.safetensors
+*.bin
+
+# ── Copyrighted papers (do not publish) ──────────────────────────────
+etat de l'art/
+
+# ── Thesis manuscript (not defended yet — remove this line to publish it)
+rapport/
+
+# ── Junk ─────────────────────────────────────────────────────────────
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db

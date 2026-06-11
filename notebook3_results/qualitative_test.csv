@@ -1,0 +1,21 @@
+clip_id,reference,prediction,correct,n_frames
+clip_9ed5adcf48ec,1000,مَرَحَبَةٌ,False,68
+clip_a9f41adc4d93,لَوَّنَ,مَرَحَبَة,False,64
+clip_c2c9d4654afd,10000,عَرَفَةٌ,False,95
+clip_cf0343533539,اِرْتَاحَ,دَرَجَةٌ,False,61
+clip_5561d9c4b3a4,أَقْسَمَ,مَرَحَوَةٌ,False,67
+clip_3440dd94112a,اِجْتِمَاعٌ,بَيْنَمَا,False,64
+clip_bbdd61eac884,نِظَامٌ,اِشْتَحَامٌ,False,96
+clip_b4a36fb39d4e,فِيلاَّ,بَيْنَهُمْ,False,83
+clip_a8e805cf4ca5,يُونْيُو,سَمِعْتُكَ,False,83
+clip_4dff96eed25f,11,بِسْمِ اللَّهِ الَّذِي لَهُ مُلْكُ السَّمَا,False,49
+clip_f4d921a1a15a,اللهُ,أَوَّلِيَّةٍ,False,110
+clip_39d048a630d2,صَبَاحُ الْخَيْرِ,عَرَفَةٌ,False,69
+clip_049aa71f1ea7,مِرْحَاضٌ,مَرَحَوْا,False,91
+clip_36e2f4c086f0,أَخِيرٌ,اَلَّا,False,88
+clip_415d3559588c,1000000,دَرَّةٌ,False,72
+clip_40aaf12fd2c2,غَاضِبٌ,اِشْتَرَاكِيَّةٌ,False,67
+clip_aebcb52a7abb,ز,أَخَذْتُ أَمْكَتَنِي,False,89
+clip_15b25e5fd7ac,عِيدٌ,اَلَّا,False,68
+clip_2ca9490fd92d,الآخِرَةُ,إِشَارَةُ-رَفْعُ-يَدٍ,False,128
+clip_101803ff24ef,حِمَارٌ وَحْشِيٌّ,ضَحَكَ,False,105

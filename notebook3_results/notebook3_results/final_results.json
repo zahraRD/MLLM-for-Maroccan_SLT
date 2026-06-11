@@ -1,0 +1,30 @@
+{
+  "random_baseline": {
+    "top1": 0.06,
+    "top5": 0.31
+  },
+  "pose_only_probe": {
+    "top1": 2.5,
+    "top5": 5.2
+  },
+  "stageA_pose_rgb": {
+    "top1": 5.0,
+    "top5": 6.0
+  },
+  "constrained_corrected": {
+    "top1": 3.3,
+    "top5": 3.3,
+    "pool": 200,
+    "n": 30
+  },
+  "free_generation": {
+    "exact_match": 0.0,
+    "n_dev": 439,
+    "unique": 145
+  },
+  "counterfactual_delta": {
+    "mean": 2.03,
+    "n": 40,
+    "positive": 40
+  }
+}
